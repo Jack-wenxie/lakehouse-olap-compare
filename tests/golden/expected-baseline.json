@@ -1,0 +1,13 @@
+{
+  "lineitem_rows": 6000,
+  "orders_rows": 1000,
+  "query_result_hash": "21266668df7148ceab322482ed619322335ff87c0210bfda4779696d152ef13f",
+  "query_result_rows": 9,
+  "result_schema_names": [
+    "status",
+    "order_month",
+    "line_count",
+    "net_revenue",
+    "avg_quantity"
+  ]
+}

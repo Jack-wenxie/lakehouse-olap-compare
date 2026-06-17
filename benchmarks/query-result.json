@@ -1,0 +1,96 @@
+{
+  "benchmark_scope": "portable_workload_sanity",
+  "claim_boundary": "DuckDB is used only as the deterministic local SQL harness; this is not a ClickHouse-vs-StarRocks service benchmark.",
+  "harness_engine": "duckdb",
+  "query": "SELECT\n      o.status,\n      CAST(date_trunc('month', o.order_date) AS DATE) AS order_month,\n      COUNT(*)::INTEGER AS line_count,\n      ROUND(SUM(l.extended_price * (1.0 - l.discount)), 4)::DOUBLE AS net_revenue,\n      ROUND(AVG(l.quantity), 4)::DOUBLE AS avg_quantity\n    FROM read_parquet('data/generated/orders.parquet') AS o\n    JOIN read_parquet('data/generated/lineitem.parquet') AS l USING (order_id)\n    WHERE l.ship_date < DATE '2024-05-01'\n    GROUP BY o.status, order_month\n    ORDER BY o.status, order_month",
+  "query_name": "monthly_status_revenue",
+  "query_result": [
+    {
+      "avg_quantity": 4.9474,
+      "line_count": 684,
+      "net_revenue": 282252.945,
+      "order_month": "2024-01-01",
+      "status": "FULFILLED"
+    },
+    {
+      "avg_quantity": 5.1,
+      "line_count": 660,
+      "net_revenue": 269015.175,
+      "order_month": "2024-02-01",
+      "status": "FULFILLED"
+    },
+    {
+      "avg_quantity": 4.95,
+      "line_count": 660,
+      "net_revenue": 270935.925,
+      "order_month": "2024-03-01",
+      "status": "FULFILLED"
+    },
+    {
+      "avg_quantity": 5.0,
+      "line_count": 744,
+      "net_revenue": 310339.155,
+      "order_month": "2024-01-01",
+      "status": "OPEN"
+    },
+    {
+      "avg_quantity": 5.0,
+      "line_count": 594,
+      "net_revenue": 248563.725,
+      "order_month": "2024-02-01",
+      "status": "OPEN"
+    },
+    {
+      "avg_quantity": 5.0,
+      "line_count": 660,
+      "net_revenue": 271476.075,
+      "order_month": "2024-03-01",
+      "status": "OPEN"
+    },
+    {
+      "avg_quantity": 5.0487,
+      "line_count": 678,
+      "net_revenue": 281540.1,
+      "order_month": "2024-01-01",
+      "status": "PENDING"
+    },
+    {
+      "avg_quantity": 5.05,
+      "line_count": 660,
+      "net_revenue": 272236.575,
+      "order_month": "2024-02-01",
+      "status": "PENDING"
+    },
+    {
+      "avg_quantity": 4.9,
+      "line_count": 660,
+      "net_revenue": 270335.325,
+      "order_month": "2024-03-01",
+      "status": "PENDING"
+    }
+  ],
+  "query_result_hash": "21266668df7148ceab322482ed619322335ff87c0210bfda4779696d152ef13f",
+  "query_result_rows": 9,
+  "result_schema": [
+    {
+      "name": "status",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "order_month",
+      "type": "DATE"
+    },
+    {
+      "name": "line_count",
+      "type": "INTEGER"
+    },
+    {
+      "name": "net_revenue",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "avg_quantity",
+      "type": "DOUBLE"
+    }
+  ]
+}

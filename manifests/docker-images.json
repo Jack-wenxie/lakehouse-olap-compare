@@ -1,0 +1,68 @@
+{
+  "claim_boundary": "Image presence only; service startup and engine-specific query benchmarking are later checkpoints.",
+  "images": {
+    "clickhouse": {
+      "architecture": "amd64",
+      "created": "2026-05-22T00:23:13.459596404Z",
+      "id": "sha256:a4202d2f7a0c0ac98aca2bda670f5b7278722463c0bdd4c2de5241e8e1e898ed",
+      "os": "linux",
+      "repo_digests": [
+        "clickhouse/clickhouse-server@sha256:a4202d2f7a0c0ac98aca2bda670f5b7278722463c0bdd4c2de5241e8e1e898ed"
+      ],
+      "repo_tags": [
+        "clickhouse/clickhouse-server:26.5.1.882-alpine"
+      ],
+      "requested_tag": "clickhouse/clickhouse-server:26.5.1.882-alpine",
+      "size_bytes": 229874991
+    },
+    "kafka": {
+      "architecture": "amd64",
+      "created": "2026-05-13T13:15:15.085862238Z",
+      "id": "sha256:9916d60eca5d599550e2c320230808fda342124ba550bb4ac4ea8591803262a0",
+      "os": "linux",
+      "repo_digests": [
+        "apache/kafka@sha256:9916d60eca5d599550e2c320230808fda342124ba550bb4ac4ea8591803262a0"
+      ],
+      "repo_tags": [
+        "apache/kafka:4.2.1"
+      ],
+      "requested_tag": "apache/kafka:4.2.1",
+      "size_bytes": 235606166
+    },
+    "spark": {
+      "architecture": "amd64",
+      "created": "2026-05-21T21:58:49.415119898Z",
+      "id": "sha256:7f44fcdd38baa7bb6fdf97f84bc12d282655d8258001a9f60287a70fb9e5033e",
+      "os": "linux",
+      "repo_digests": [
+        "apache/spark@sha256:7f44fcdd38baa7bb6fdf97f84bc12d282655d8258001a9f60287a70fb9e5033e"
+      ],
+      "repo_tags": [
+        "apache/spark:4.1.2-scala2.13-java17-python3-ubuntu"
+      ],
+      "requested_tag": "apache/spark:4.1.2-scala2.13-java17-python3-ubuntu",
+      "size_bytes": 795109629
+    },
+    "starrocks": {
+      "architecture": "amd64",
+      "created": "2026-05-28T19:53:22.050902164Z",
+      "id": "sha256:44e657e582fb53e96df249e793f864f3159b82767f5c2aaa06cb173ec7a34550",
+      "os": "linux",
+      "repo_digests": [
+        "starrocks/allin1-ubuntu@sha256:44e657e582fb53e96df249e793f864f3159b82767f5c2aaa06cb173ec7a34550"
+      ],
+      "repo_tags": [
+        "starrocks/allin1-ubuntu:4.1.1"
+      ],
+      "requested_tag": "starrocks/allin1-ubuntu:4.1.1",
+      "size_bytes": 2023957081
+    }
+  },
+  "manifest_type": "docker_image_ledger",
+  "required_images": {
+    "clickhouse": "clickhouse/clickhouse-server:26.5.1.882-alpine",
+    "kafka": "apache/kafka:4.2.1",
+    "spark": "apache/spark:4.1.2-scala2.13-java17-python3-ubuntu",
+    "starrocks": "starrocks/allin1-ubuntu:4.1.1"
+  }
+}

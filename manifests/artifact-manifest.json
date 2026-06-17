@@ -1,0 +1,78 @@
+{
+  "file_count": 18,
+  "files": [
+    {
+      "path": "benchmarks/baseline.json",
+      "sha256": "6be9b80eb51349bd19d116073acb1009aceef66e834be02d8806e3cbbbb7bf23"
+    },
+    {
+      "path": "benchmarks/query-result.json",
+      "sha256": "4b8b96cdb36f16cd31b6195e77d714d1f5833c71d4f0aa055a8742cbfddddb24"
+    },
+    {
+      "path": "manifests/docker-images.json",
+      "sha256": "d93c43a2813b09e28c17be71463a3062d272e94d14ef7e2122b8c32c4ff5977d"
+    },
+    {
+      "path": "dataset-cards/workload-card.md",
+      "sha256": "68c32a5c0797fd2fe9325c1bfc42c9e3624e6f86316dd94a6ff90dead262a5fd"
+    },
+    {
+      "path": "eval-cards/day1-eval-card.md",
+      "sha256": "d38f68a4c8bd5acdffb2ec5308e5395cf5773bfd66d61700d7711ad35fbee79a"
+    },
+    {
+      "path": "docs/evidence-matrix.md",
+      "sha256": "0efa4b11b8eaf9f8ac4beb0b91c77155f400872387d94d690d21cea8fd63fb2d"
+    },
+    {
+      "path": "docs/rca.md",
+      "sha256": "7a248c8f046c53f1813d40e9880bb759fab42b2c54b26b062e3f9732af194494"
+    },
+    {
+      "path": "docs/adr/0001-day1-engine-scope.md",
+      "sha256": "8054b1c2635a69008aba668dba93dac1f2e96b66acf5cbd3262fa920541186fe"
+    },
+    {
+      "path": "scripts/verify.ps1",
+      "sha256": "3353626b3ad3be8222bb742d6795e9253f1ea97cf9b141efa8a6a0a6e9debeae"
+    },
+    {
+      "path": "src/lakehouse_olap_compare/__init__.py",
+      "sha256": "ef0ef6a847d0e6d298db10f968ef3feaa86a45092a5cfff85452aed48593868d"
+    },
+    {
+      "path": "src/lakehouse_olap_compare/benchmark.py",
+      "sha256": "7dd68a478069a2dc1a5d14398fbb40a41c8589a5ecf7b36129bf6fa39984ca91"
+    },
+    {
+      "path": "src/lakehouse_olap_compare/common.py",
+      "sha256": "c1b7f8810b9773835e4f56fc70607e8459297cf22fb2d66512f015e0497b45e6"
+    },
+    {
+      "path": "src/lakehouse_olap_compare/docker_manifest.py",
+      "sha256": "989e381aa0551c7c656184d4ee9eebbfbd89b1cf87f39c6c596da5760666899c"
+    },
+    {
+      "path": "src/lakehouse_olap_compare/verify_outputs.py",
+      "sha256": "b338df05be69f88a75488cac19bd3b64e45b797b82bc7e3d284278c99ba296d7"
+    },
+    {
+      "path": "src/lakehouse_olap_compare/workload.py",
+      "sha256": "83cd1918be8b628b80abd7861a6f1771ba14bc7bb5649f0c34a8af3b121e2e4b"
+    },
+    {
+      "path": "tests/golden/expected-baseline.json",
+      "sha256": "2e80ff91ddb8579bc34b4ab17e1398641b45c236c34befab92f7f9407128215a"
+    },
+    {
+      "path": "README.md",
+      "sha256": "30acf5dbe45d20de292aa7cae6c5894c7223ff6841bc4d2e77396ec2cfe82c51"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "820d99988fa7c02b1bb6caa75f15a95e4552c38ace3faf162a84fcdf60006a98"
+    }
+  ],
+  "manifest_type": "day1_artifact_manifest"
+}

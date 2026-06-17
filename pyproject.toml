@@ -1,0 +1,9 @@
+[project]
+name = "lakehouse-olap-compare"
+version = "0.1.0"
+description = "Day-1 local evidence pack for lakehouse and OLAP engine selection."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

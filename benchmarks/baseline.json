@@ -1,0 +1,49 @@
+{
+  "benchmark_scope": "portable_workload_sanity",
+  "claim_boundary": "DuckDB is used only as the deterministic local SQL harness; this is not a ClickHouse-vs-StarRocks service benchmark.",
+  "day1_engine_scope": [
+    "clickhouse",
+    "starrocks"
+  ],
+  "harness_engine": "duckdb",
+  "query_name": "monthly_status_revenue",
+  "query_result_hash": "21266668df7148ceab322482ed619322335ff87c0210bfda4779696d152ef13f",
+  "query_result_rows": 9,
+  "result_schema": [
+    {
+      "name": "status",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "order_month",
+      "type": "DATE"
+    },
+    {
+      "name": "line_count",
+      "type": "INTEGER"
+    },
+    {
+      "name": "net_revenue",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "avg_quantity",
+      "type": "DOUBLE"
+    }
+  ],
+  "workload": {
+    "dataset": "synthetic_tpch_like_day1",
+    "files": {
+      "lineitem": {
+        "path": "data/generated/lineitem.parquet",
+        "sha256": "3d0140115bae9c83ad3209360e52b2cecf49e7030e23854c26a5c41962500114"
+      },
+      "orders": {
+        "path": "data/generated/orders.parquet",
+        "sha256": "5a682ce6f59d9c76003802578b9de238c7d73688ad28f02943423a60a8c68045"
+      }
+    },
+    "lineitem_rows": 6000,
+    "orders_rows": 1000
+  }
+}
